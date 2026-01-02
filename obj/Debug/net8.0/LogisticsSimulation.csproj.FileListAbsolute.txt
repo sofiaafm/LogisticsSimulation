@@ -1,0 +1,14 @@
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\bin\Debug\net8.0\LogisticsSimulation.exe
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\bin\Debug\net8.0\LogisticsSimulation.deps.json
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\bin\Debug\net8.0\LogisticsSimulation.runtimeconfig.json
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\bin\Debug\net8.0\LogisticsSimulation.dll
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\bin\Debug\net8.0\LogisticsSimulation.pdb
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\LogisticsSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\LogisticsSimulation.AssemblyInfoInputs.cache
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\LogisticsSimulation.AssemblyInfo.cs
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\LogisticsSimulation.csproj.CoreCompileInputs.cache
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\LogisticsSimulation.dll
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\refint\LogisticsSimulation.dll
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\LogisticsSimulation.pdb
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\LogisticsSimulation.genruntimeconfig.cache
+C:\Users\fidas\OneDrive\Υπολογιστής\LogisticsSimulation\obj\Debug\net8.0\ref\LogisticsSimulation.dll
